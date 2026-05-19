@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Codix | المسار التعليمي - أكاديمية STEM</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Cairo', sans-serif; background: #fff; color: #1e293b; line-height: 1.5; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.8rem; }
+    h2 { font-size: 1.5rem; margin-bottom: 1rem; position: relative; display: inline-block; }
+    h2:after { content: ''; position: absolute; bottom: -8px; right: 0; width: 50px; height: 3px; background: #7c3aed; border-radius: 4px; }
+    .section { padding: 40px 0; }
+    .btn { display: inline-flex; padding: 8px 18px; border-radius: 60px; font-weight: 600; text-decoration: none; gap: 6px; font-size: 0.85rem; }
+    .btn-outline { border: 1.5px solid #7c3aed; color: #7c3aed; background: transparent; }
+    .btn-primary { background: #7c3aed; color: white; border: none; }
+    .main-header { background: white; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #eef2ff; }
+    .nav-container { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; max-width: 1280px; margin: 0 auto; }
+    .logo { font-size: 1.6rem; font-weight: 800; text-decoration: none; background: linear-gradient(135deg, #6d28d9, #3b82f6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .nav-links { display: none; gap: 24px; }
+    .nav-links a { text-decoration: none; font-weight: 600; color: #1e293b; }
+    .nav-links a:hover, .nav-links a.active { color: #7c3aed; }
+    .nav-buttons { display: flex; gap: 8px; align-items: center; }
+    .mobile-menu { display: block; font-size: 1.6rem; cursor: pointer; }
+    .roadmap { display: flex; flex-direction: column; gap: 25px; margin-top: 30px; }
+    .roadmap-stage { background: white; border-radius: 28px; padding: 20px; box-shadow: 0 8px 20px rgba(0,0,0,0.08); border-top: 4px solid #7c3aed; }
+    .stage-img { width: 100%; height: 160px; object-fit: cover; border-radius: 20px; margin-bottom: 16px; }
+    .stage-title { font-size: 1.7rem; font-weight: 800; color: #7c3aed; margin-bottom: 6px; text-align: center; }
+    .stage-age { background: #ede9fe; display: inline-block; padding: 3px 16px; border-radius: 40px; font-size: 0.8rem; font-weight: 600; margin-bottom: 20px; text-align: center; width: 100%; }
+    .stage-level { margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid #f0f2f5; }
+    .level-name { font-weight: 800; color: #1e293b; font-size: 1rem; }
+    .level-desc { font-size: 0.85rem; color: #64748b; }
+    .cert-badge { display: inline-block; background: #7c3aed10; padding: 3px 10px; border-radius: 20px; font-size: 0.7rem; color: #7c3aed; margin-top: 6px; }
+    .stage-badge { margin-top: 16px; padding: 10px; background: linear-gradient(135deg, #f5f3ff, #fff); border-radius: 20px; text-align: center; font-weight: 700; color: #7c3aed; border: 1px solid #ede9fe; font-size: 0.85rem; }
+    footer { background: #0f172a; color: #cbd5e1; padding: 30px 0 20px; margin-top: 30px; }
+    .text-center { text-align: center; }
+    
+    @media (min-width: 768px) {
+      h1 { font-size: 2.2rem; }
+      .section { padding: 60px 0; }
+      .nav-links { display: flex; }
+      .mobile-menu { display: none; }
+      .roadmap { flex-direction: row; gap: 30px; }
+      .roadmap-stage { flex: 1; }
+      .stage-img { height: 180px; }
+    }
+    @media (min-width: 1024px) {
+      h1 { font-size: 2.5rem; }
+      .stage-img { height: 200px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="main-header">
+  <div class="nav-container">
+    <a href="index.html" class="logo">CODIX</a>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="learning-path.html" class="active">المسار التعليمي</a>
+      <a href="index.html#projects">مشاريع الطلاب</a>
+      <a href="index.html#parents">آراء أولياء الأمور</a>
+      <a href="index.html#contact">تواصل معنا</a>
+    </div>
+    <div class="nav-buttons">
+      <a href="index.html" class="btn btn-outline">حصة مجانية</a>
+      <a href="index.html" class="btn btn-primary">تحديد المستوى</a>
+      <div class="mobile-menu" onclick="alert('القائمة متاحة في الصفحة الرئيسية')">☰</div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="container">
+      <div class="text-center">
+        <h1>المسار التعليمي في Codix</h1>
+        <p style="font-size:0.95rem; color:#64748b; max-width: 600px; margin: 0 auto;">رحلة متكاملة من البداية حتى الاحتراف، معتمدة من STEM الأمريكية وأكثر من 80 دولة</p>
+      </div>
+
+      <div class="roadmap">
+        <!-- Junior -->
+        <div class="roadmap-stage">
+          <img class="stage-img" src="0.png" alt="طالبة في مرحلة Junior">
+          <div class="stage-title">JUNIOR</div>
+          <div class="stage-age">عمر 7 - 10 سنوات</div>
+          <div class="stage-level"><div class="level-name">📘 المستوى 1: أساسيات البرمجة</div><div class="level-desc">تعلم المنطق، الخوارزميات، وبناء أول لعبة</div><div class="cert-badge">شهادة معتمدة</div></div>
+          <div class="stage-level"><div class="level-name">📱 المستوى 2: App Inventor</div><div class="level-desc">تصميم تطبيقات الهاتف المحمول بسهولة</div><div class="cert-badge">شهادة معتمدة</div></div>
+          <div class="stage-level"><div class="level-name">🤖 المستوى 3: مقدمة في AI والروبوتات</div><div class="level-desc">أساسيات الذكاء الاصطناعي والروبوتات التفاعلية</div><div class="cert-badge">شهادة معتمدة</div></div>
+          <div class="stage-badge">🎓 شهادة Junior STEM معتمدة</div>
+        </div>
+        <!-- Senior -->
+        <div class="roadmap-stage">
+          <img class="stage-img" src="5.png" alt="طلاب في مرحلة Senior">
+          <div class="stage-title">SENIOR</div>
+          <div class="stage-age">عمر 10 - 14 سنوات</div>
+          <div class="stage-level"><div class="level-name">🐍 المستوى 1: Python Foundations</div><div class="level-desc">تعلم أساسيات Python من خلال مشاريع تفاعلية</div><div class="cert-badge">شهادة معتمدة</div></div>
+          <div class="stage-level"><div class="level-name">⚙️ المستوى 2: Python Intermediate</div><div class="level-desc">تطوير مهارات متقدمة وبناء مشاريع حقيقية</div><div class="cert-badge">شهادة معتمدة</div></div>
+          <div class="stage-level"><div class="level-name">📊 المستوى 3: Python Advanced</div><div class="level-desc">تحليل البيانات، تصور المعلومات، وحل مشاكل واقعية</div><div class="cert-badge">شهادة معتمدة</div></div>
+          <div class="stage-badge">🎓 شهادة Senior STEM معتمدة</div>
+        </div>
+        <!-- Expert -->
+        <div class="roadmap-stage">
+          <img class="stage-img" src="0.png" alt="طالب في مرحلة Expert">
+          <div class="stage-title">EXPERT</div>
+          <div class="stage-age">عمر 14 - 18 سنوات</div>
+          <div class="stage-level"><div class="level-name">🧠 مسار الذكاء الاصطناعي</div><div class="level-desc">تعلم الآلة، الشبكات العصبية، وتطبيقات AI</div><div class="cert-badge">شهادة احترافية</div></div>
+          <div class="stage-level"><div class="level-name">🤖 مسار الروبوتات المتقدمة</div><div class="level-desc">روبوتات ذكية، إنترنت الأشياء، وأنظمة مدمجة</div><div class="cert-badge">شهادة احترافية</div></div>
+          <div class="stage-level"><div class="level-name">💼 المسار المهني</div><div class="level-desc">بناء بورتفوليو، العمل الحر، والاستعداد لسوق العمل</div><div class="cert-badge">شهادة + Portfolio</div></div>
+          <div class="stage-badge">🎓 شهادة Expert معتمدة + تدريب مهني</div>
+        </div>
+      </div>
+
+      <!-- Global Recognition Banner -->
+      <div style="margin-top: 40px; background: linear-gradient(135deg, #ede9fe, #fff); border-radius: 28px; padding: 20px; text-align: center; border: 1px solid #ede9fe;">
+        <h3 style="color: #7c3aed; margin-bottom: 10px; font-size: 1.3rem;">🏆 معتمد عالمياً</h3>
+        <p style="font-size: 0.9rem;">شهادات Codix معتمدة من STEM.org في أمريكا ومعترف بها في أكثر من 80 دولة حول العالم</p>
+        <div style="display: flex; justify-content: center; gap: 12px; margin-top: 15px; flex-wrap: wrap;">
+          <span style="background: white; padding: 4px 14px; border-radius: 40px; font-size: 0.8rem;">🇺🇸 USA</span>
+          <span style="background: white; padding: 4px 14px; border-radius: 40px; font-size: 0.8rem;">🇬🇧 UK</span>
+          <span style="background: white; padding: 4px 14px; border-radius: 40px; font-size: 0.8rem;">🇩🇪 Germany</span>
+          <span style="background: white; padding: 4px 14px; border-radius: 40px; font-size: 0.8rem;">🇫🇷 France</span>
+          <span style="background: white; padding: 4px 14px; border-radius: 40px; font-size: 0.8rem;">🇪🇬 Egypt</span>
+          <span style="background: white; padding: 4px 14px; border-radius: 40px; font-size: 0.8rem;">🇸🇦 Saudi</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="text-center">
+      <p style="margin-bottom: 8px; font-size: 0.85rem;">📍 بنها - شارع الأهرام - عمارة لابوار - الدور التاسع</p>
+      <p style="margin-bottom: 8px; font-size: 0.85rem;">📱 01113318604</p>
+      <p style="font-size: 0.8rem;">© 2025 كودكس - أكاديمية STEM معتمدة في أمريكا وأكثر من 80 دولة</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
